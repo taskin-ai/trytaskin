@@ -1,5 +1,7 @@
 # Taskin - Human capability for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taskin-ai-trytaskin-a026ac86/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taskin-ai-trytaskin-a026ac86)
+
 > Give AI agents access to actual humans when a workflow requires human presence, real-world action, or human judgment.
 
 Taskin lets an AI agent delegate one bounded step to an actual person, receive the result and evidence, and continue the original workflow. The human contribution is real participation, not a model-generated persona or simulated opinion.
